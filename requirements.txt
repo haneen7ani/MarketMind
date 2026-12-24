@@ -1,1 +1,12 @@
-
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+scipy
+jupyter
+streamlit
+joblib
+xgboost
+statsmodels
+plotly
